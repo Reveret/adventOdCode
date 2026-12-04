@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "advent-of-code-solutions"
+version = "0.1.0"
+description = "Personal Advent of Code solutions"
+requires-python = ">=3.11"
+dependencies = [
+    "advent-of-code-data>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["aoc*", "solutions*"]
