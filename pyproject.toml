@@ -9,6 +9,7 @@ description = "Personal Advent of Code solutions"
 requires-python = ">=3.11"
 dependencies = [
     "advent-of-code-data>=2.0",
+    "numpy>=1.27",
 ]
 
 [project.optional-dependencies]
